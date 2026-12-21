@@ -152,6 +152,12 @@ A separate report page was created with drill-through functionality to provide m
 
 The completed Power BI report was prepared for publishing and sharing through Power BI Service.
 
+![Power BI Publishing Success](https://raw.githubusercontent.com/Ayush202005-tech/Insurance-Data-Analysis-Dashboard/main/Screenshot%202026-12-21%20172400.png)
+
+## Dashoard Snapshots 
+![Insurance Data Analysis Dashboard](https://raw.githubusercontent.com/Ayush202005-tech/Insurance-Data-Analysis-Dashboard/main/Screenshot%202026-12-21%20172658.png)
+
+![Insurance Policy Details](https://raw.githubusercontent.com/Ayush202005-tech/Insurance-Data-Analysis-Dashboard/main/Screenshot%202026-12-21%20172821.png)
 
 ## Dashboard Visualizations
 
