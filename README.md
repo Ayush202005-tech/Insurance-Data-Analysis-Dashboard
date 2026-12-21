@@ -1,8 +1,8 @@
 # Insurance-Data-Analysis-Dashboard
 Interactive Insurance Data Analysis Dashboard built using Microsoft Power BI to analyze customer demographics, policy distribution, premium amounts, coverage amounts, and insurance claims through dynamic visualizations and KPIs.
-# Insurance Data Analysis Dashboard | Power BI
 
-### Dashboard Link : [Click Here to View Interactive Insurance Dashboard](https://app.powerbi.com/links/-2HN4jzA61?ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f&pbi_source=linkShare&bookmarkGuid=2d50a6a0-f777-4d3c-8287-59301e40fa5b)
+
+[Click Here to View Interactive Insurance Dashboard](https://app.powerbi.com/links/-2HN4jzA61?ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f&pbi_source=linkShare&bookmarkGuid=2d50a6a0-f777-4d3c-8287-59301e40fa5b)
 
 
 ## Project Overview
